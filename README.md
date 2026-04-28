@@ -56,6 +56,6 @@ To build a successful career in advertising and media, contributing creative sol
 
 ## Contact
 
-- Email: santian  
+- Email: lucriciabangs@gmail.com  
 
 - contact: +232 75615316 
